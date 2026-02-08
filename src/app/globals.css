@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --electric-cyan: #00d2ff;
+  --vibrant-purple: #9d50bb;
+  --neon-orange: #f7971e;
+}
