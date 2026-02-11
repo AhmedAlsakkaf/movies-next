@@ -10,13 +10,13 @@ export const Header = () => {
       <div className="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
         {/* Logo section */}
         <div className="flex items-center space-x-4">
-          <Image
+          {/* <Image
             src="/logo.png"
             alt="Movies Next Logo"
             width={50}
             height={50}
             className="brightness-110"
-          />
+          /> */}
           <div className="hidden md:block">
             <h1 className="text-xl font-bold text-white">Movies Next</h1>
           </div>
